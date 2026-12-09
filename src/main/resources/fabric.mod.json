@@ -17,16 +17,13 @@
 	"entrypoints": {
 		"main": [
 			"com.redfox.ret.MainEntryPoint"
-		],
-		"client": [
-			"com.redfox.ret.client.ClientEntryPoint"
 		]
 	},
 	"depends": {
-		"fabricloader": ">=0.19.3",
-		"minecraft": "~26.3",
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*",
-		"trinkets-updated": "4.2.1+26.3"
+		"trinkets-updated": "4.3.0+26.4"
 	}
 }

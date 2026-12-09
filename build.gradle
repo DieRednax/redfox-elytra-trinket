@@ -25,7 +25,6 @@ loom {
 	mods {
 		"redfox-elytra-trinket" {
 			sourceSet sourceSets.main
-			sourceSet sourceSets.client
 		}
 	}
 }
